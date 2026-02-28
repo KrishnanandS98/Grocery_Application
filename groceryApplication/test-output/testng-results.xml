@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-28T14:19:35 IST" name="Suite" finished-at="2026-02-28T14:19:41 IST" duration-ms="5904">
+    <groups>
+    </groups>
+    <test started-at="2026-02-28T14:19:35 IST" name="Test" finished-at="2026-02-28T14:19:41 IST" duration-ms="5904">
+      <class name="testScript.AdminUserTest">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testScript.AdminUserTest@700fb871]" started-at="2026-02-28T14:19:35 IST" name="initializeBrowser" finished-at="2026-02-28T14:19:38 IST" duration-ms="2407" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserAbleToCreateNewUser()[pri:0, instance:testScript.AdminUserTest@700fb871]" started-at="2026-02-28T14:19:38 IST" name="verifyUserAbleToCreateNewUser" description="user is trying to create a new user" finished-at="2026-02-28T14:19:41 IST" duration-ms="3435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserAbleToCreateNewUser -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.AdminUserTest@700fb871]" started-at="2026-02-28T14:19:41 IST" name="closeBrowser" finished-at="2026-02-28T14:19:41 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserAbleToCreateNewUser status=SUCCESS method=AdminUserTest.verifyUserAbleToCreateNewUser()[pri:0, instance:testScript.AdminUserTest@700fb871] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testScript.AdminUserTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
