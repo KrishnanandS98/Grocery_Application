@@ -16,20 +16,20 @@ public class HomeTest extends Base {
 
 	@Test(description = "user is logging out from the current session")
 	public void verifyUserAbleToLogoutSuccesfully() throws IOException {
-		
+
 		String userNameValue = ExcelUtility.getStringData(0, 0, "LoginSheet");
 		String passwordValue = ExcelUtility.getStringData(0, 1, "LoginSheet");
 		LoginPage loginPageGroceryApnObj = new LoginPage(driver);
 		loginPageGroceryApnObj.enterUserName(userNameValue).enterPwd(passwordValue);
-		
-		homepage=loginPageGroceryApnObj.clickSignInBtn();
-		//HomePage homePageObj = new HomePage(driver); since we are passing driver 2 times we are removing this
+
+		homepage = loginPageGroceryApnObj.clickSignInBtn();
+		// HomePage homePageObj = new HomePage(driver); since we are passing driver 2
+		// times we are removing this
 		homepage.clickAdminButton();
-		loginPageGroceryApnObj=homepage.clickLogoutButton();
+		loginPageGroceryApnObj = homepage.clickLogoutButton();
 		String expected = "7rmart supermarket";
 		String actual = loginPageGroceryApnObj.getTextofrmartSupermarker();
-		Assert.assertEquals(actual, expected,Constant.USERLOGOUT);
-		
-		
+		Assert.assertEquals(actual, expected, Constant.USERLOGOUT);
+
 	}
 }
